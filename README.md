@@ -4,7 +4,7 @@ A responsive weather web application built with React (Vite + TypeScript) that d
 
 ##  Live Demo
 
-**Deployed on Vercel:** [https://weather-app-hessa.vercel.app](https://weather-app-hessa.vercel.app)
+**Deployed on Vercel:** https://weather-fhmgtna3q-hessaalmasaad-6112s-projects.vercel.app/ 
 
 ##  Features
 
