@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+}
+/* hide horizontal scrollbar on mobile forecast row */
+.hide-scroll {
+  -ms-overflow-style: none;  /* IE/Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+.hide-scroll::-webkit-scrollbar {
+  display: none;             /* Chrome/Safari */
+}
